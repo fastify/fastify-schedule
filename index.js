@@ -16,7 +16,7 @@ function plugin (fastify, _opts, next) {
 }
 
 const fastifySchedulePlugin = fp(plugin, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/schedule'
 })
 
