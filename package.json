@@ -1,6 +1,6 @@
 {
   "name": "@fastify/schedule",
-  "version": "7.0.2",
+  "version": "8.0.0-rc.0",
   "description": "Fastify plugin for scheduling periodic jobs",
   "license": "MIT",
   "maintainers": [
